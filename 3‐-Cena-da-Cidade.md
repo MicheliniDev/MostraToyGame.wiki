@@ -1,4 +1,4 @@
-# 3.1- Explicação da cena:
+# 3.1- Explicação da Cena:
 
 A cena foi construída para apresentar ao jogador as mecânicas do jogo, sendo uma fase mais fácil, com poucos inimigos e mais curta. Posteriormente, adicionaremos um combate com o General Oswald, onde terminará a cena.<br>
 
@@ -12,4 +12,4 @@ Na cena da cidade, fizemos um prefab para o jogador que possui um script para mo
 
 Guilherme Santos: Responsável pela programação no Unity e documentação.<br>
 
-Matheus: Responsável pela montagem da cena e documentação.
+Matheus Henrique: Responsável pela montagem da cena e documentação.
