@@ -1,8 +1,10 @@
 # **Dupla e Relatório:**
 
-Igor Cafazzi: Responsável pela documentação, level design/montagem da cena.
+Igor Cafazzi
 
-Igor Michelini: Responsável pelos scripts e auxílio na montagem da cena.
+Igor Michelini
+
+Ambos fizeram documentação, scripts e level design. Michelini mais focado nos scripts, fez a maior parte. Cafazzi mais focado no level design, fez a maior parte. Na documentação ambos se auxiliaram.
 
 # **Vídeo da Cena:**
 
