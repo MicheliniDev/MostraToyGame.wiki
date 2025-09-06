@@ -1,6 +1,6 @@
 # Singletons
 Um padrão de design que garante que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância. Útil para sistemas globais e (ou), muito importantes para o jogo. <br>
-No nosso jogo, foi utilizado nas classes GameManager, TimeManager, InputManager, AudioManager, DialogueManager e Player. Assim permitindo que sistemas importantes sejam facilmente acessáveis quando necessários.
+No nosso jogo, foi utilizado nas classes GameManager, TimeManager, InputManager, SoundManager, DialogueManager e Player. Assim permitindo que sistemas importantes sejam facilmente acessáveis quando necessários.
 
 # Herança
 Permite que subclasses que herdam de uma superclasse compartilhem métodos e propriedades. <br>
