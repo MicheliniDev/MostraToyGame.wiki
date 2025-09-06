@@ -1,3 +1,7 @@
+# Singletons
+Um padrão de design que garante que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância. Útil para sistemas globais e (ou), muito importantes para o jogo.
+No nosso jogo, foi utilizado nas classes GameManager, TimeManager, InputManager, AudioManager, DialogueManager e Player. Assim permitindo que sistemas importantes sejam facilmente acessáveis quando necessários.
+
 # Herança
 Permite que subclasses que herdam de uma superclasse compartilhem métodos e propriedades. <br>
 No nosso jogo foi utilizado nas classes Health, PlayerState e EnemyState. Essas classes servem como base para outras, PlayerHealth e EnemyHealth ambos herdam de Health e podem ou não sobrescrever métodos virtuais. Todos os estados do jogador e do inimigo derivam de PlayerState e EnemyState.
@@ -12,16 +16,11 @@ No nosso jogo, foi utilizado por meio do IFacingFlippable, e IAnimationPlayer. N
 
 # Eventos
 Permitem que uma classe notifique outras classes quando algo de interesse ocorrer. <br>
-No nosso jogo foi utilizado no sistema de Parry, vida e input. A classe PlayerHealth dispara um evento quando o jogador morre, forçando a máquina de estados do jogador a trocar o estado atual para o estado de morte. Também foi usado no sistema de parry, eventos são disparados quando ocorre um parry perfeito ou imperfeito, nesse caso, a classe ParryBinding inscreve nesse evento e causa o inimigo ficar atordoado ao aparar. E no sistema de input, utilizando do novo sistema de input, eventos são disparados a cada ação que o jogador faz.
+No nosso jogo foi utilizado no sistema de Parry, vida e input. A classe PlayerHealth dispara um evento quando o jogador morre, forçando a máquina de estados do jogador a trocar o estado atual para o estado de morte. Também foi usado no sistema de parry, eventos são disparados quando ocorre um parry perfeito ou imperfeito, nesse caso, a classe ParryBinding inscreve nesse evento e causa o inimigo ficar atordoado ao aparar.
 
 # Scriptable Objects
 É um contêiner que permite salvar grandes quantidades de dados, independente de instâncias de classes. <br>
-No nosso jogo, foi utilizado no InputReader e no SO_PlayerStats. SO_PlayerStats utiliza de scriptable objects para salvar os dados do jogador, ou seja, vida, dano e etc.
-
-# Novo Sistema de Input
-Serve como substituto para o antigo Input Manager da Unity. <br>
-No novo sistema de input, as keybinds e ações são controlados pela interface da Unity, e há diversas formas diferentes de pegar o input do jogador: O componente PlayerInput e por meio da classe C# gerada automaticamente. <br>
-No nosso jogo, foi usado a classe C# gerada automaticamente e um Scriptable Object que herda da interface IPlayerActions que é gerada automaticamente.
+No nosso jogo, foi utilizado no SO_Dialogue e em LevelConnection. SO_Dialogue armazena uma lista de falas de diálogos, utilizada pelo DialogueManager para mostrar o diálogo. E LevelConnection é usada para armazenar conexões de níveis, carregando suavemente entre cenas.
 
 # Eventos de Animação
 Permitem que funções sejam chamadas a partir de certo momento dentro de uma animação. <br>
@@ -35,6 +34,30 @@ No nosso jogo foram utilizados para definir direção com Facings, os estados do
 É um padrão de design utilizado para definir comportamentos complexos. Ela consiste de um número finito de estados e transições entre esses estados. FSMs são usadas para definir os estados de objetos, personagens, ou sistemas dentro de um jogo. <br>
 No nosso jogo, foi usada para controlar o comportamento do jogador e do inimigo. Suas máquinas de estados são encontradas nas classes PlayerFSMController e EnemyFSMController, cada estado é seu próprio componente e as entidades só podem estar em um estado por vez, permitindo melhor controle sobre o jogador e os inimigos.
 
-# Layers
+# Layers de Física
 Permite controle sobre que objetos em certas Layers podem colidir com outros objetos em outras Layers. <br>
 No nosso jogo, foi usado para bloquear contato entre o jogador e o inimigo.
+
+# Layers de Ordenação
+Customiza a ordem em que a Unity desenha sprites na tela.
+Existem 5 layers diferentes no nosso jogo: Background, Foreground, Ground, Enemies e Player. Assim podendo ajustar o que o jogador consegue ver no jogo e como ele vê.
+
+# Abstração
+Faz com que classes não interajam com uma classe concreta, mais sim com uma abstrata, permitindo diferentes comportamentos dependendo de qual implementação da abstração é usada.
+Foi usada no nosso jogo em DamageDealer. A classe DamageDealer apenas procura por um objeto Health e dá dano, para ele, não importa se é um inimigo ou jogador. Isso faz com que esse único script funcione para multiplas entidades danificáveis.
+
+# Structs
+Structs são como versões "light", porém é definido como sendo um tipo de valor, diferentemente de classes, que são um tipo de referência.
+No nosso jogo, foram usados em CharacterDialogue e PlayerCheckPoint. Para armazenar dados em um tipo de contêiner que não sejam importantes o suficiente para serem em uma classe própria.
+
+# Prefabs
+É uma forma de criar um preset de um GameObject, com todos os seus componentes e configurações já feitas, podendo ser adicionado em qualquer cena e funcionar da mesma forma.
+No nosso jogo, foi utilizado para os inimigos, câmeras e o GameManager, um prefab grande que contém tudo que o jogo precisa para funcionar, como o AudioManager e o Player.
+
+# Timeline
+É uma forma de criar cutscenes na Unity.
+No nosso jogo foi utilizado para criar as cenas pré-chefes e a inicialização do jogo (com tela do BG e transição pra Menu).
+
+# Sistema de Partículas
+É uma forma de criar efeitos de partícula na Unity.
+No nosso jogo, foi utilizado para criar os efeitos de dano e morte dos inimigos.
