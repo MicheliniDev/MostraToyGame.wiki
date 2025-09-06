@@ -1,5 +1,5 @@
 # Singletons
-Um padrão de design que garante que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância. Útil para sistemas globais e (ou), muito importantes para o jogo.
+Um padrão de design que garante que uma classe tenha apenas uma instância, enquanto provê um ponto de acesso global para essa instância. Útil para sistemas globais e (ou), muito importantes para o jogo. <br>
 No nosso jogo, foi utilizado nas classes GameManager, TimeManager, InputManager, AudioManager, DialogueManager e Player. Assim permitindo que sistemas importantes sejam facilmente acessáveis quando necessários.
 
 # Herança
@@ -39,11 +39,11 @@ Permite controle sobre que objetos em certas Layers podem colidir com outros obj
 No nosso jogo, foi usado para bloquear contato entre o jogador e o inimigo.
 
 # Layers de Ordenação
-Customiza a ordem em que a Unity desenha sprites na tela.
+Customiza a ordem em que a Unity desenha sprites na tela. <br>
 Existem 5 layers diferentes no nosso jogo: Background, Foreground, Ground, Enemies e Player. Assim podendo ajustar o que o jogador consegue ver no jogo e como ele vê.
 
 # Abstração
-Faz com que classes não interajam com uma classe concreta, mais sim com uma abstrata, permitindo diferentes comportamentos dependendo de qual implementação da abstração é usada.
+Faz com que classes não interajam com uma classe concreta, mais sim com uma abstrata, permitindo diferentes comportamentos dependendo de qual implementação da abstração é usada. <br>
 Foi usada no nosso jogo em DamageDealer. A classe DamageDealer apenas procura por um objeto Health e dá dano, para ele, não importa se é um inimigo ou jogador. Isso faz com que esse único script funcione para multiplas entidades danificáveis.
 
 # Structs
@@ -51,13 +51,13 @@ Structs são como versões "light", porém é definido como sendo um tipo de val
 No nosso jogo, foram usados em CharacterDialogue e PlayerCheckPoint. Para armazenar dados em um tipo de contêiner que não sejam importantes o suficiente para serem em uma classe própria.
 
 # Prefabs
-É uma forma de criar um preset de um GameObject, com todos os seus componentes e configurações já feitas, podendo ser adicionado em qualquer cena e funcionar da mesma forma.
+É uma forma de criar um preset de um GameObject, com todos os seus componentes e configurações já feitas, podendo ser adicionado em qualquer cena e funcionar da mesma forma. <br>
 No nosso jogo, foi utilizado para os inimigos, câmeras e o GameManager, um prefab grande que contém tudo que o jogo precisa para funcionar, como o AudioManager e o Player.
 
 # Timeline
-É uma forma de criar cutscenes na Unity.
+É uma forma de criar cutscenes na Unity. <br>
 No nosso jogo foi utilizado para criar as cenas pré-chefes e a inicialização do jogo (com tela do BG e transição pra Menu).
 
 # Sistema de Partículas
-É uma forma de criar efeitos de partícula na Unity.
+É uma forma de criar efeitos de partícula na Unity. <br>
 No nosso jogo, foi utilizado para criar os efeitos de dano e morte dos inimigos.
