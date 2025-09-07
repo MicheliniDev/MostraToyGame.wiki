@@ -29,3 +29,4 @@ Caso dito ataque ultrapasse a janela de 0,15 segundos, mas ainda esteja menor qu
 
 ### Diálogo
 - Avançar diálogo: Espaço ou Enter no teclado. A e B ou X e Bolinha no controle
+- Pular diálogo: Escape no teclado. Start no controle
