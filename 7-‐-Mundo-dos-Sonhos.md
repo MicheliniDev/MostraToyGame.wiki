@@ -1,4 +1,6 @@
-<h1>Vídeo da gameplay:<h1/>
+<h1>Imagens da gameplay:<h1/>
+
+<img width="1074" height="176" alt="{EDD61D5D-5DCA-4CCA-B18B-B089DFDAB0F9}" src="https://github.com/user-attachments/assets/bc79c55b-257e-4c30-a86b-29b9b9274bff" />
 
 
 <h1>Sobre a cena:<h1/>
